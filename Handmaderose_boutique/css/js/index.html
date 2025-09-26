@@ -1,0 +1,135 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <title>Handmade Rose Boutique | Soap rose arrangements</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="description" content="Handmade rose arrangements crafted with love. Shop bouquets and luxury collections." />
+  <meta property="og:title" content="Handmade Rose Boutique" />
+  <meta property="og:description" content="Natural rose arrangements crafted with love." />
+  <meta property="og:image" content="assets/hero.jpg" />
+  <link rel="icon" href="assets/logo.png" />
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body class="bg-rose-50 text-stone-800">
+  <a class="sr-only focus:not-sr-only focus:absolute focus:top-2 focus:left-2 underline" href="#main">Skip to content</a>
+
+  <!-- Header -->
+  <header class="border-b bg-white/80 backdrop-blur sticky top-0 z-50">
+    <div class="mx-auto max-w-6xl px-4 py-3 flex items-center justify-between">
+      <div class="flex items-center gap-3">
+        <img src="assets/logo.png" alt="Handmade Rose Boutique logo" class="h-9 w-9 rounded" />
+        <span class="font-semibold tracking-wide">Handmade Rose Boutique</span>
+      </div>
+      <nav class="flex items-center gap-6">
+        <a class="hover:underline" href="#products">Products</a>
+        <a class="hover:underline" href="#about">About</a>
+        <a class="hover:underline" href="#contact">Contact</a>
+        <button id="open-faves" class="rounded-full border px-3 py-1 text-sm hover:bg-rose-100"
+                aria-haspopup="dialog" aria-controls="faves-dialog">♡ Favourites</button>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Hero (optional) -->
+  <section class="relative">
+    <img src="assets/logo1.png.png" alt="" class="h-[44vh] w-full object-cover object-center" />
+    <div class="absolute inset-0 bg-gradient-to-t from-rose-900/40 to-transparent"></div>
+    <div class="absolute bottom-6 left-0 right-0 mx-auto max-w-6xl px-4 text-white">
+      <h1 class="text-3xl md:text-5xl font-semibold drop-shadow">Handmade rose arrangements</h1>
+      <p class="mt-2 max-w-xl text-white/90">Bouquets & luxury collections made with care.</p>
+      <a href="#products" class="mt-4 inline-block rounded-xl bg-white text-stone-900 px-5 py-2 font-medium hover:bg-rose-100">Shop the collection</a>
+    </div>
+  </section>
+
+  <!-- Main -->
+  <main id="main" class="mx-auto max-w-6xl px-4 py-10">
+    <section id="products" aria-labelledby="products-heading">
+      <div class="flex items-end justify-between gap-4">
+        <div>
+          <h2 id="products-heading" class="text-2xl font-semibold">Products</h2>
+          <p class="text-sm text-stone-600">Use category or search to find your favourite.</p>
+          <img src="img/amour-de-rose.png" alt="test" style="height:400px">Blush-toned roses with butterfly accent in a chic box.
+          Price £35
+
+          <img src="img/black-tie-rose.png" alt="test" style="height:400px">Monochrome black & white roses—polished and elegant.
+          Price £45
+
+          <img src="img/blush-macaron.png" alt="test" style="height:400px">Soft pink roses with ribbon bow and a delicate butterfly.
+          Price £35
+
+          <img src="img/eternal-rose-luxe.png" alt="test" style="height:400px">Deep red roses with champagne accents and pearls.
+          Price £20
+
+          <img src="img/mint-opaline.png" alt="test" style="height:400px">Refreshing mint-green roses tied with a soft rope bow.
+          Price £50
+
+          <img src="img/pastel-dreams.png" alt="test" style="height:400px">Pastel pink, blue and lilac roses with butterfly detail. 
+          Price £45
+
+          <img src="img/ruby-reverie.png" alt="test" style="height:400px">Striking red & navy roses, butterfly and pearl accents.
+          Price £30
+
+          <img src="img/sapphire-serenade.png" alt="test" style="height:400px">Vibrant blue roses with silver pearls and a satin bow.
+          Price £25
+          
+
+        </div>
+        <div class="flex gap-2">
+          <input id="search" class="border rounded-lg px-3 py-2 w-56" type="search"
+                 placeholder="Search… (e.g., Royal)" aria-label="Search products" />
+          <select id="category" class="border rounded-lg px-3 py-2" aria-label="Filter by category">
+            <option value="all">All categories</option>
+            <!-- app.js will auto-fill more categories -->
+          </select>
+        </div>
+      </div>
+
+      <ul id="grid" class="mt-6 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6" aria-live="polite"></ul>
+      <p id="empty" class="hidden mt-6 text-stone-500">No products match your search.</p>
+    </section>
+
+    <section id="about" class="mt-16">
+      <h2 class="text-2xl font-semibold">About the Boutique</h2>
+      <p class="mt-2 max-w-3xl text-stone-700">
+        Every arrangement is carefully crafted with a focus on colour harmony and presentation.
+        We love butterflies, bows, pearls—and gorgeous roses. Flowers that last forever, bringing joy and beauty to your space. Suprise your loved ones.
+        Each piece is made to order, ensuring freshness and quality. Whether you're celebrating a special occasion or simply want to brighten your day, our bouquets are designed to make every moment memorable.
+        Thank you for supporting our small business and allowing us to share our passion for flowers with you
+      </p>
+    </section>
+
+    <section id="contact" class="mt-16">
+      <h2 class="text-2xl font-semibold">Contact & Shop</h2>
+      <div class="mt-2 flex items-center gap-3">
+        <a class="hover:underline" href="https://www.instagram.com/handmaderose_boutique/" target="_blank" rel="noopener">Instagram</a>
+        <a class="underline" href="https://rosesbyandrea.etsy.com" target="_blank" rel="noopener">Shop on Etsy</a>
+        <span aria-hidden="true">•</span>
+        <a class="underline" href="mailto:andreaszekely26@gmail.com">Email</a>
+      </div>
+    </section>
+  </main>
+
+  <!-- Dialog used for Favourites and Quick View -->
+  <div id="faves-dialog" class="fixed inset-0 hidden" role="dialog" aria-modal="true" aria-labelledby="faves-title">
+    <div class="absolute inset-0 bg-black/40"></div>
+    <div class="relative mx-auto mt-16 w-[92vw] max-w-xl rounded-2xl bg-white p-4 shadow-xl">
+      <div class="flex items-center justify-between">
+        <h3 id="faves-title" class="text-lg font-semibold">Your favourites</h3>
+        <button id="close-faves" class="rounded-lg border px-2 py-1" aria-label="Close dialog">✕</button>
+      </div>
+      <ul id="faves-list" class="mt-4 divide-y"></ul>
+    </div>
+  </div>
+
+  <footer class="mt-16 border-t">
+    <div class="mx-auto max-w-6xl px-4 py-8 text-sm text-stone-500">
+      © <span id="year"></span> Handmade Rose Boutique. All rights reserved.
+    </div>
+  </footer>
+
+  <script src="js/products.js"></script>
+  <script type="module" src="js/app.js"></script>
+</body>
+</html>
